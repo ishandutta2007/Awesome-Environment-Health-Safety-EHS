@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Environment-Health-Safety-EHS/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Environment-Health-Safety-EHS?style=flat-square&color=10B981" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Environment-Health-Safety-EHS/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Environment-Health-Safety-EHS?style=flat-square&color=10B981" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Environment-Health-Safety-EHS/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -51,52 +51,52 @@ The global **EHS software market** is estimated at **$2.8 billion to $7.6 billio
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Home Assistant (`home-assistant/core`)](https://github.com/home-assistant/core)** [![GitHub stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
+- **[Home Assistant (`home-assistant/core`)](https://github.com/home-assistant/core)** [![GitHub_Stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
   Open-source IoT automation platform widely adapted with ESPHome for indoor air quality (CO2, PM2.5, VOC), temperature/humidity alerts, and facility safety sensor monitoring.
 
-- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Industry-standard open-source observability and visualization suite for real-time continuous emissions monitoring (CEMS), utility metering, and plant safety KPI dashboards.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source enterprise suite enabling organizations to manage safety inspection checklists, Corrective and Preventive Actions (CAPA), equipment maintenance schedules, and incident approvals.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP featuring built-in Quality/Safety Inspection templates, Non-Conformance & CAPA tracking, preventive equipment maintenance logs, and employee safety training records.
 
-- **[TimescaleDB (`timescale/timescaledb`)](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB (`timescale/timescaledb`)](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   High-performance open-source time-series PostgreSQL database ideal for storing high-frequency environmental telemetry, air/water sensor logs, and energy/emissions metrics.
 
-- **[ThingsBoard (`thingsboard/thingsboard`)](https://github.com/thingsboard/thingsboard)** [![GitHub stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
+- **[ThingsBoard (`thingsboard/thingsboard`)](https://github.com/thingsboard/thingsboard)** [![GitHub_Stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
   Open-source IoT platform for device management, real-time telemetry collection, rule-engine safety alarms, and industrial environmental monitoring dashboards.
 
-- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Modern open-source form, checklist, and survey engine ideal for anonymous near-miss reporting portals, ergonomic self-assessments, and safety culture pulse checks.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   Full-featured open-source Governance, Risk, and Compliance (GRC) platform adaptable for ISO 45001 (Occupational Health & Safety) and ISO 14001 (Environmental Management) risk registers, audits, and control evidence.
 
-- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub_Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
   Battle-tested open-source survey and audit form platform for workplace safety assessments, contractor onboarding questionnaires, and compliance feedback.
 
-- **[OpenLCA (`GreenDelta/olca-app`)](https://github.com/GreenDelta/olca-app)** [![GitHub stars](https://img.shields.io/github/stars/GreenDelta/olca-app?style=social&color=white)](https://github.com/GreenDelta/olca-app/stargazers)  
+- **[OpenLCA (`GreenDelta/olca-app`)](https://github.com/GreenDelta/olca-app)** [![GitHub_Stars](https://img.shields.io/github/stars/GreenDelta/olca-app?style=social&color=white)](https://github.com/GreenDelta/olca-app/stargazers)  
   Leading open-source Life Cycle Assessment (LCA) and sustainability modeling software for Scope 1/2/3 carbon footprinting, product environmental impact, and ESG reporting.
 
-- **[ODK Central (`getodk/central`)](https://github.com/getodk/central)** [![GitHub stars](https://img.shields.io/github/stars/getodk/central?style=social&color=white)](https://github.com/getodk/central/stargazers)  
+- **[ODK Central (`getodk/central`)](https://github.com/getodk/central)** [![GitHub_Stars](https://img.shields.io/github/stars/getodk/central?style=social&color=white)](https://github.com/getodk/central/stargazers)  
   Open-source offline mobile inspection and auditing server paired with ODK Collect for field safety audits, environmental sampling, barcode/QR equipment scans, and geospatial mapping.
 
-- **[KoboToolbox (`kobotoolbox/kpi`)](https://github.com/kobotoolbox/kpi)** [![GitHub stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
+- **[KoboToolbox (`kobotoolbox/kpi`)](https://github.com/kobotoolbox/kpi)** [![GitHub_Stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
   Open-source mobile field data collection and inspection platform (SafetyCulture/iAuditor alternative) working offline on Android/iOS/web with GPS coordinates, photo capture, and skip-logic checklists.
 
-- **[SimpleRisk (`simplerisk/bundles`)](https://github.com/simplerisk/bundles)** [![GitHub stars](https://img.shields.io/github/stars/simplerisk/bundles?style=social&color=white)](https://github.com/simplerisk/bundles/stargazers)  
+- **[SimpleRisk (`simplerisk/bundles`)](https://github.com/simplerisk/bundles)** [![GitHub_Stars](https://img.shields.io/github/stars/simplerisk/bundles?style=social&color=white)](https://github.com/simplerisk/bundles/stargazers)  
   Accessible open-source risk management platform allowing safety and operations teams to log workplace hazards, score likelihood/severity matrices, and track mitigation plans.
 
 ---
 
 ## 🤝 How to Contribute
 
-Contributions are welcome! Please open a Pull Request to add or update EHS SaaS platforms or open-source projects. Keep descriptions factual, include official links, and verify pricing/star counts before submitting.
+Contributions are welcome! Please open a Pull Request to add or update EHS SaaS platforms or open-source projects. Keep descriptions factual, include official links, and verify pricing/Stars_Counts before submitting.
 
 ## ⭐ Star History
 
@@ -108,4 +108,4 @@ Thank you for exploring **Awesome Environment, Health & Safety (EHS)**! If you f
 
 ## ⚖️ Disclaimer
 
-Pricing, company revenue/valuation figures, and GitHub star counts are provided for informational purposes and reflect publicly available data as of December 2026. Always verify current pricing and licensing directly with the vendor.
+Pricing, company revenue/valuation figures, and GitHub Stars_Counts are provided for informational purposes and reflect publicly available data as of December 2026. Always verify current pricing and licensing directly with the vendor.
