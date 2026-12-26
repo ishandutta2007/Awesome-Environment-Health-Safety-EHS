@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Environment, Health, and Safety Management (EHS)](https://sap.com)**  
-
-  Enterprise EHS and product compliance suite tightly integrated with SAP S/4HANA covering incident management, occupational health, workplace safety, hazardous substance management, and emissions tracking.
-
-
-
-- **[VelocityEHS](https://ehs.com)**  
-
-  Cloud EHS and ESG platform renowned for chemical Safety Data Sheet (SDS) management, industrial ergonomics, operational risk, incident reporting, and contractor safety.
-
-
-
-- **[Intelex (by Fortive)](https://intelex.com)**  
-
-  Enterprise Environment, Health, Safety, and Quality (EHSQ) management software offering configurable audit workflows, incident root-cause analysis, compliance tracking, and mobile field apps.
-
-
-
-- **[Enablon (by Wolters Kluwer)](https://wolterskluwer.com)**  
-
-  Global EHS, Operational Risk Management, and ESG reporting platform supporting high-hazard industries with Control of Work (Permit-to-Work), barrier management, and sustainability disclosures.
-
-
-
-- **[Sphera (SpheraCloud)](https://sphera.com)**  
-
-  Enterprise Operational Risk, EHS, Product Stewardship, and ESG performance software uniting chemical management, process safety, and Life Cycle Assessment (LCA) data.
-
-
-
-- **[SafetyCulture (formerly iAuditor)](https://safetyculture.com)**  
-
-  Mobile-first workplace operations and safety inspection platform empowering frontline teams to run digital checklists, log hazards/incidents, assign corrective actions (CAPA), and train workers.
-
-
-
-- **[Cority](https://cority.com)**  
-
-  Comprehensive SaaS EHSQ and occupational health platform covering industrial hygiene, ergonomic assessments, environmental compliance, safety management, and sustainability analytics.
-
-
-
-- **[Benchmark Gensuite](https://benchmarkgensuite.com)**  
-
-  Cloud-based EHS, sustainability, and ESG compliance suite offering mobile inspection tools, lockout/tagout (LOTO) procedures, incident tracking, and AI-assisted hazard recognition.
-
-
-
-- **[EcoOnline](https://ecoonline.com)**  
-
-  Cloud EHS, chemical safety, and ESG reporting software simplifying COSHH/SDS chemical inventories, risk assessments, lone-worker protection, and incident management.
-
-
-
-- **[Ecesis](https://ecesis.net)**  
-
-  Configurable cloud EHS and ISO 14001/45001 management system providing audit management, corrective/preventive action (CAPA) tracking, compliance calendars, and environmental reporting.
+| Platform | Description | Starting Price | Free Tier / Trial Limit |
+| :--- | :--- | :--- | :--- |
+| **[SAP Environment, Health, and Safety Management (EHS)](https://sap.com)** | Enterprise EHS and product compliance suite tightly integrated with SAP S/4HANA covering incident management, occupational health, workplace safety, hazardous substance management, and emissions tracking. | Custom enterprise quote (licensed by Full Use Equivalents [FUE] / user volume) | No self-service free trial; request-based live demo and PoC sandbox |
+| **[VelocityEHS](https://ehs.com)** | Cloud EHS and ESG platform renowned for chemical Safety Data Sheet (SDS) management, industrial ergonomics, operational risk, incident reporting, and contractor safety. | Custom modular quote (based on selected modules & organization size) | Free SDS Trial account (search & download up to 5 free SDSs); no full-platform self-service trial (free demo) |
+| **[Intelex (by Fortive)](https://intelex.com)** | Enterprise Environment, Health, Safety, and Quality (EHSQ) management software offering configurable audit workflows, incident root-cause analysis, compliance tracking, and mobile field apps. | ~$44–$49/user/month (Safety Essentials SMB tier, min 25 users, billed annually, ~$13,200/yr) | Request-based guided trial / pre-configured sandbox with sample data (no open self-service trial) |
+| **[Enablon (by Wolters Kluwer)](https://wolterskluwer.com)** | Global EHS, Operational Risk Management, and ESG reporting platform supporting high-hazard industries with Control of Work (Permit-to-Work), barrier management, and sustainability disclosures. | Quote-based (~$9,000–$50,000+/yr estimated depending on modules, users & sites) | No self-service free trial; live guided demo or PoC upon request |
+| **[Sphera (SpheraCloud)](https://sphera.com)** | Enterprise Operational Risk, EHS, Product Stewardship, and ESG performance software uniting chemical management, process safety, and Life Cycle Assessment (LCA) data. | Quote-based (~£31,000+/yr base modules for 250 seats; enterprise ~$50k–$500k+/yr) | No self-service free trial for SpheraCloud; live product demo upon request |
+| **[SafetyCulture (formerly iAuditor)](https://safetyculture.com)** | Mobile-first workplace operations and safety inspection platform empowering frontline teams to run digital checklists, log hazards/incidents, assign corrective actions (CAPA), and train workers. | $24/user/month (billed annually) or $29/user/month (monthly) for Premium | **Free Forever:** Up to 10 users, max 5 active inspection templates ($0/mo) |
+| **[Cority](https://cority.com)** | Comprehensive SaaS EHSQ and occupational health platform covering industrial hygiene, ergonomic assessments, environmental compliance, safety management, and sustainability analytics. | Custom quote (multi-year subscription + one-time implementation fee) | No self-service free trial; personalized demo upon request |
+| **[Benchmark Gensuite](https://benchmarkgensuite.com)** | Cloud-based EHS, sustainability, and ESG compliance suite offering mobile inspection tools, lockout/tagout (LOTO) procedures, incident tracking, and AI-assisted hazard recognition. | Quote-based (no per-user seat fees for core reporting; tiered by Ready/Quick Start/Enterprise) | No free trial or free plan; scheduled product demo upon request |
+| **[EcoOnline](https://ecoonline.com)** | Cloud EHS, chemical safety, and ESG reporting software simplifying COSHH/SDS chemical inventories, risk assessments, lone-worker protection, and incident management. | ~£4,430 (~$5,778)/year (Safety Foundations, up to 25 protected workers on 1 site) | No self-service free trial; request-a-demo / PoC consultation |
+| **[Ecesis](https://ecesis.net)** | Configurable cloud EHS and ISO 14001/45001 management system providing audit management, corrective/preventive action (CAPA) tracking, compliance calendars, and environmental reporting. | ~$125–$137/user/month (or ~$350/month for Small Business packages) | No self-service free trial; free 30-minute guided demo |
 
 
 
