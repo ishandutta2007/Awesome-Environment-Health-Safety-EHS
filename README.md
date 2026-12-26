@@ -1,166 +1,102 @@
-# Awesome-Environment-Health-Safety-EHS
+![Awesome Environment, Health & Safety (EHS) Banner](assets/banner.svg)
 
-## Top Environment, Health & Safety (EHS) Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Environment-Health-Safety-EHS/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Environment-Health-Safety-EHS?style=flat-square&color=10B981" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Environment-Health-Safety-EHS/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+</p>
 
+# 🛡️ Awesome Environment, Health & Safety (EHS)
 
+**A curated directory of top EHS software, SaaS platforms, and open-source GitHub projects** for workplace safety, incident & near-miss reporting, mobile safety inspections, ISO 45001 / ISO 14001 / OSHA compliance, chemical Safety Data Sheet (SDS) management, ESG & Scope 1/2/3 carbon accounting, and industrial IoT environmental monitoring.
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+*Last updated: December 2026*
 
-*Focused on EHS Incident & Near-Miss Reporting, Safety Inspections & Checklists, ISO 45001 / ISO 14001 Risk & Compliance, ESG & Carbon Emissions Accounting, Chemical SDS Management & Industrial IoT Environmental Monitoring*  
+## 📑 Table of Contents
 
-**Last updated: December 2026**
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted EHS Platforms](#️-saas--hosted-ehs-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚖️ Disclaimer](#️-disclaimer)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Environment, Health & Safety (EHS)**. These platforms, inspection apps, and telemetry systems empower safety officers, plant managers, and sustainability teams to log workplace incidents and near-misses, conduct mobile safety audits, manage Hazardous Chemical Safety Data Sheets (SDS), track Scope 1/2/3 carbon emissions, monitor air/water quality sensors, and enforce ISO 45001, ISO 14001, and OSHA compliance.
+The global **EHS software market** is estimated at **$2.8 billion to $7.6 billion in 2026** (growing at a **7.4%–10%+ CAGR**), driven by stricter OSHA/ISO compliance, AI-assisted hazard detection, and corporate ESG reporting mandates. The sector exhibits a **hybrid structure**: **concentrated at the top** among enterprise suites (SAP, Wolters Kluwer/Enablon, Sphera, Cority, VelocityEHS) that actively acquire smaller vendors, while **moderately fragmented** across regional, SME, and vertical-specific compliance tools.
 
+---
 
+## ☁️ SaaS / Hosted EHS Platforms
 
-**Examples** include SAP Environment, Health, and Safety Management (EHS), VelocityEHS, Intelex, Enablon (Wolters Kluwer), Sphera, SafetyCulture (iAuditor), Cority, Benchmark Gensuite, EcoOnline, and Ecesis (the category leaders). 
+*Sorted descending by company size (annual revenue / valuation).*
 
+| Platform | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limit | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| **[SAP EHS](https://sap.com)** | ~$41.6B annual revenue (€36.8B) | Custom enterprise quote (licensed by Full Use Equivalents [FUE] / user volume) | No self-service free trial; request-based live demo and PoC sandbox | Enterprise EHS and product compliance suite tightly integrated with SAP S/4HANA covering incident management, occupational health, workplace safety, hazardous substance management, and emissions tracking. |
+| **[Enablon (Wolters Kluwer)](https://wolterskluwer.com)** | ~$7.1B TTM revenue (~$22.7B market cap) | Quote-based (~$9,000–$50,000+/yr estimated depending on modules, users & sites) | No self-service free trial; live guided demo or PoC upon request | Global EHS, Operational Risk Management, and ESG reporting platform supporting high-hazard industries with Control of Work (Permit-to-Work), barrier management, and sustainability disclosures. |
+| **[Intelex (Fortive)](https://intelex.com)** | ~$4.4B TTM revenue (Fortive Corp.) | ~$44–$49/user/month (Safety Essentials SMB tier, min 25 users, billed annually, ~$13,200/yr) | Request-based guided trial / pre-configured sandbox with sample data (no open self-service trial) | Enterprise Environment, Health, Safety, and Quality (EHSQ) management software offering configurable audit workflows, incident root-cause analysis, compliance tracking, and mobile field apps. |
+| **[Sphera (SpheraCloud)](https://sphera.com)** | ~$300M–$320M est. revenue ($1.4B–$3B valuation) | Quote-based (~£31,000+/yr base modules for 250 seats; enterprise ~$50k–$500k+/yr) | No self-service free trial for SpheraCloud; live product demo upon request | Enterprise Operational Risk, EHS, Product Stewardship, and ESG performance software uniting chemical management, process safety, and Life Cycle Assessment (LCA) data. |
+| **[SafetyCulture (iAuditor)](https://safetyculture.com)** | ~$90M–$100M+ ARR ($2.5B valuation) | $24/user/month (billed annually) or $29/user/month (monthly) for Premium | **Free Forever:** Up to 10 users, max 5 active inspection templates ($0/mo) | Mobile-first workplace operations and safety inspection platform empowering frontline teams to run digital checklists, log hazards/incidents, assign corrective actions (CAPA), and train workers. |
+| **[Cority](https://cority.com)** | ~$100M–$150M+ est. revenue (Thoma Bravo-backed) | Custom quote (multi-year subscription + one-time implementation fee) | No self-service free trial; personalized demo upon request | Comprehensive SaaS EHSQ and occupational health platform covering industrial hygiene, ergonomic assessments, environmental compliance, safety management, and sustainability analytics. |
+| **[VelocityEHS](https://ehs.com)** | ~$70M–$125M est. revenue (PE-backed) | Custom modular quote (based on selected modules & organization size) | Free SDS Trial account (search & download up to 5 free SDSs); no full-platform trial (free demo) | Cloud EHS and ESG platform renowned for chemical Safety Data Sheet (SDS) management, industrial ergonomics, operational risk, incident reporting, and contractor safety. |
+| **[Benchmark Gensuite](https://benchmarkgensuite.com)** | ~$68.7M reported revenue (Vista Equity-backed) | Quote-based (no per-user seat fees for core reporting; tiered by Ready/Quick Start/Enterprise) | No free trial or free plan; scheduled product demo upon request | Cloud-based EHS, sustainability, and ESG compliance suite offering mobile inspection tools, lockout/tagout (LOTO) procedures, incident tracking, and AI-assisted hazard recognition. |
+| **[EcoOnline](https://ecoonline.com)** | ~$10M–$50M+ est. revenue (Apax Partners-backed) | ~£4,430 (~$5,778)/year (Safety Foundations, up to 25 protected workers on 1 site) | No self-service free trial; request-a-demo / PoC consultation | Cloud EHS, chemical safety, and ESG reporting software simplifying COSHH/SDS chemical inventories, risk assessments, lone-worker protection, and incident management. |
+| **[Ecesis](https://ecesis.net)** | ~$1M–$5M est. revenue (boutique EHS SaaS) | ~$125–$137/user/month (or ~$350/month for Small Business packages) | No self-service free trial; free 30-minute guided demo | Configurable cloud EHS and ISO 14001/45001 management system providing audit management, corrective/preventive action (CAPA) tracking, compliance calendars, and environmental reporting. |
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, mobile safety inspection & audit checklists (Odoo Field Service/Quality, ERPNext Quality, Formbricks, KoboToolbox, ODK Collect), EHS risk & ISO 14001/45001 compliance suites (CISO Assistant, Eramba, SimpleRisk), ESG & carbon emissions calculators (Tracardi/Solar/Carbon-tracker, OpenLCA, Climatiq-style engines), and industrial IoT air/environmental telemetry stacks (ThingsBoard, Home Assistant/ESPHome, Grafana + TimescaleDB) — ideal for EHS directors, safety engineers, sustainability leads, and industrial IT architects.
+## 🛠️ Open-Source GitHub Projects
 
+*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
 
+- **[Home Assistant (`home-assistant/core`)](https://github.com/home-assistant/core)** [![GitHub stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
+  Open-source IoT automation platform widely adapted with ESPHome for indoor air quality (CO2, PM2.5, VOC), temperature/humidity alerts, and facility safety sensor monitoring.
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  Industry-standard open-source observability and visualization suite for real-time continuous emissions monitoring (CEMS), utility metering, and plant safety KPI dashboards.
 
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source enterprise suite enabling organizations to manage safety inspection checklists, Corrective and Preventive Actions (CAPA), equipment maintenance schedules, and incident approvals.
 
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-| Platform | Description | Starting Price | Free Tier / Trial Limit |
-| :--- | :--- | :--- | :--- |
-| **[SAP Environment, Health, and Safety Management (EHS)](https://sap.com)** | Enterprise EHS and product compliance suite tightly integrated with SAP S/4HANA covering incident management, occupational health, workplace safety, hazardous substance management, and emissions tracking. | Custom enterprise quote (licensed by Full Use Equivalents [FUE] / user volume) | No self-service free trial; request-based live demo and PoC sandbox |
-| **[VelocityEHS](https://ehs.com)** | Cloud EHS and ESG platform renowned for chemical Safety Data Sheet (SDS) management, industrial ergonomics, operational risk, incident reporting, and contractor safety. | Custom modular quote (based on selected modules & organization size) | Free SDS Trial account (search & download up to 5 free SDSs); no full-platform self-service trial (free demo) |
-| **[Intelex (by Fortive)](https://intelex.com)** | Enterprise Environment, Health, Safety, and Quality (EHSQ) management software offering configurable audit workflows, incident root-cause analysis, compliance tracking, and mobile field apps. | ~$44–$49/user/month (Safety Essentials SMB tier, min 25 users, billed annually, ~$13,200/yr) | Request-based guided trial / pre-configured sandbox with sample data (no open self-service trial) |
-| **[Enablon (by Wolters Kluwer)](https://wolterskluwer.com)** | Global EHS, Operational Risk Management, and ESG reporting platform supporting high-hazard industries with Control of Work (Permit-to-Work), barrier management, and sustainability disclosures. | Quote-based (~$9,000–$50,000+/yr estimated depending on modules, users & sites) | No self-service free trial; live guided demo or PoC upon request |
-| **[Sphera (SpheraCloud)](https://sphera.com)** | Enterprise Operational Risk, EHS, Product Stewardship, and ESG performance software uniting chemical management, process safety, and Life Cycle Assessment (LCA) data. | Quote-based (~£31,000+/yr base modules for 250 seats; enterprise ~$50k–$500k+/yr) | No self-service free trial for SpheraCloud; live product demo upon request |
-| **[SafetyCulture (formerly iAuditor)](https://safetyculture.com)** | Mobile-first workplace operations and safety inspection platform empowering frontline teams to run digital checklists, log hazards/incidents, assign corrective actions (CAPA), and train workers. | $24/user/month (billed annually) or $29/user/month (monthly) for Premium | **Free Forever:** Up to 10 users, max 5 active inspection templates ($0/mo) |
-| **[Cority](https://cority.com)** | Comprehensive SaaS EHSQ and occupational health platform covering industrial hygiene, ergonomic assessments, environmental compliance, safety management, and sustainability analytics. | Custom quote (multi-year subscription + one-time implementation fee) | No self-service free trial; personalized demo upon request |
-| **[Benchmark Gensuite](https://benchmarkgensuite.com)** | Cloud-based EHS, sustainability, and ESG compliance suite offering mobile inspection tools, lockout/tagout (LOTO) procedures, incident tracking, and AI-assisted hazard recognition. | Quote-based (no per-user seat fees for core reporting; tiered by Ready/Quick Start/Enterprise) | No free trial or free plan; scheduled product demo upon request |
-| **[EcoOnline](https://ecoonline.com)** | Cloud EHS, chemical safety, and ESG reporting software simplifying COSHH/SDS chemical inventories, risk assessments, lone-worker protection, and incident management. | ~£4,430 (~$5,778)/year (Safety Foundations, up to 25 protected workers on 1 site) | No self-service free trial; request-a-demo / PoC consultation |
-| **[Ecesis](https://ecesis.net)** | Configurable cloud EHS and ISO 14001/45001 management system providing audit management, corrective/preventive action (CAPA) tracking, compliance calendars, and environmental reporting. | ~$125–$137/user/month (or ~$350/month for Small Business packages) | No self-service free trial; free 30-minute guided demo |
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Odoo Community Edition (`odoo/odoo` - Quality, Maintenance, Field Service & Approvals)](https://github.com)**  
-
-  Flagship modular open-source enterprise suite enabling organizations to manage safety inspection checklists, Corrective and Preventive Actions (CAPA), equipment maintenance schedules, and incident approvals.
-
-
-
-- **[ERPNext (`frappe/erpnext` - Quality Management & Asset Maintenance)](https://github.com)**  
-
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP featuring built-in Quality/Safety Inspection templates, Non-Conformance & CAPA tracking, preventive equipment maintenance logs, and employee safety training records.
 
+- **[TimescaleDB (`timescale/timescaledb`)](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+  High-performance open-source time-series PostgreSQL database ideal for storing high-frequency environmental telemetry, air/water sensor logs, and energy/emissions metrics.
 
+- **[ThingsBoard (`thingsboard/thingsboard`)](https://github.com/thingsboard/thingsboard)** [![GitHub stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
+  Open-source IoT platform for device management, real-time telemetry collection, rule-engine safety alarms, and industrial environmental monitoring dashboards.
 
-- **[KoboToolbox (`kobotoolbox/kpi`)](https://github.com)**  
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Modern open-source form, checklist, and survey engine ideal for anonymous near-miss reporting portals, ergonomic self-assessments, and safety culture pulse checks.
 
-  Industry-standard open-source mobile field data collection and inspection platform (SafetyCulture/iAuditor alternative) working offline on Android/iOS/web with GPS coordinates, photo capture, and skip-logic checklists.
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+  Full-featured open-source Governance, Risk, and Compliance (GRC) platform adaptable for ISO 45001 (Occupational Health & Safety) and ISO 14001 (Environmental Management) risk registers, audits, and control evidence.
 
+- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+  Battle-tested open-source survey and audit form platform for workplace safety assessments, contractor onboarding questionnaires, and compliance feedback.
 
+- **[OpenLCA (`GreenDelta/olca-app`)](https://github.com/GreenDelta/olca-app)** [![GitHub stars](https://img.shields.io/github/stars/GreenDelta/olca-app?style=social&color=white)](https://github.com/GreenDelta/olca-app/stargazers)  
+  Leading open-source Life Cycle Assessment (LCA) and sustainability modeling software for Scope 1/2/3 carbon footprinting, product environmental impact, and ESG reporting.
 
-- **[ODK Collect & ODK Central (`getodk/central` & `getodk/collect`)](https://github.com)**  
+- **[ODK Central (`getodk/central`)](https://github.com/getodk/central)** [![GitHub stars](https://img.shields.io/github/stars/getodk/central?style=social&color=white)](https://github.com/getodk/central/stargazers)  
+  Open-source offline mobile inspection and auditing server paired with ODK Collect for field safety audits, environmental sampling, barcode/QR equipment scans, and geospatial mapping.
 
-  Battle-tested open-source offline mobile inspection and auditing suite trusted globally for field safety audits, environmental sampling, barcode/QR equipment scans, and geospatial mapping.
+- **[KoboToolbox (`kobotoolbox/kpi`)](https://github.com/kobotoolbox/kpi)** [![GitHub stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
+  Open-source mobile field data collection and inspection platform (SafetyCulture/iAuditor alternative) working offline on Android/iOS/web with GPS coordinates, photo capture, and skip-logic checklists.
 
-
-
-- **[Formbricks (`formbricks/formbricks`) & LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com)**  
-
-  Modern open-source form, checklist, and survey engines ideal for anonymous near-miss reporting portals, ergonomic self-assessments, and safety culture pulse checks.
-
-
-
-- **[CISO Assistant (`intuitem/ciso-assistant-community`) & Eramba (`eramba/eramba`)](https://github.com)**  
-
-  Full-featured open-source Governance, Risk, and Compliance (GRC) platforms adaptable for ISO 45001 (Occupational Health & Safety) and ISO 14001 (Environmental Management) risk registers, audits, and control evidence.
-
-
-
-- **[SimpleRisk (`simplerisk/bundles`)](https://github.com)**  
-
+- **[SimpleRisk (`simplerisk/bundles`)](https://github.com/simplerisk/bundles)** [![GitHub stars](https://img.shields.io/github/stars/simplerisk/bundles?style=social&color=white)](https://github.com/simplerisk/bundles/stargazers)  
   Accessible open-source risk management platform allowing safety and operations teams to log workplace hazards, score likelihood/severity matrices, and track mitigation plans.
 
+---
 
+## 🤝 How to Contribute
 
-- **[OpenLCA (`GreenDelta/olca-app`)](https://github.com)**  
+Contributions are welcome! Please open a Pull Request to add or update EHS SaaS platforms or open-source projects. Keep descriptions factual, include official links, and verify pricing/star counts before submitting.
 
-  Premier open-source Life Cycle Assessment (LCA) and sustainability modeling software engineered in Java for calculating product carbon footprints, environmental impacts, and Scope 3 supply-chain emissions.
+## ⚖️ Disclaimer
 
-
-
-- **[CarbonFootprint / CodeCarbon (`mlco2/codecarbon`) & Electricity Maps Open Data](https://github.com)**  
-
-  Open-source carbon accounting libraries and grid carbon-intensity datasets helping enterprises measure, track, and reduce energy and compute emissions.
-
-
-
-- **[ThingsBoard Community Edition (`thingsboard/thingsboard`)](https://github.com)**  
-
-  Comprehensive open-source Industrial IoT platform for real-time environmental telemetry—monitoring facility air quality (PM2.5, CO2, VOCs), noise levels, water discharge, and automated safety threshold alarms.
-
-
-
-- **[Frappe Helpdesk (`frappe/helpdesk`) & Zammad (`zammad/zammad`)](https://github.com)**  
-
-  Modern open-source incident and case management platforms configurable as EHS Hazard & Near-Miss Reporting Desks with SLA escalation timers, photo attachments, and CAPA routing.
-
-
-
-- **[Snipe-IT (`grokability/snipe-it`)](https://github.com)**  
-
-  Leading open-source asset management platform widely used to track Personal Protective Equipment (PPE) issuance, fire extinguisher/AED inspections, calibration due dates, and safety certifications.
-
-
-
-- **[Moodle (`moodle/moodle`)](https://github.com)**  
-
-  World's most widely deployed open-source Learning Management System (LMS) used by EHS teams to deliver and audit mandatory OSHA/ISO safety training, LOTO certifications, and hazard communication modules.
-
-
-
-- **[NocoDB (`nocodb/nocodb`) & Directus (`directus/directus`)](https://github.com)**  
-
-  Open-source relational database and no-code portal builders enabling EHS teams to build custom Chemical Inventory & Safety Data Sheet (SDS) registries, Permit-to-Work logs, and inspection trackers.
-
-
-
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com)**  
-
-  Self-hosted open-source document management system with Tesseract OCR and auto-tagging—ideal for indexing thousands of vendor Chemical Safety Data Sheets (SDS/MSDS), permits, and environmental test certificates.
-
-
-
-- **[Outline (`outline/outline`) & BookStack (`BookStackApp/BookStack`)](https://github.com)**  
-
-  Modern open-source enterprise knowledge bases hosting Standard Operating Procedures (SOPs), Lockout/Tagout (LOTO) manuals, emergency evacuation plans, and PPE guidelines with SSO.
-
-
-
-- **[Grafana (`grafana/grafana`) & TimescaleDB (`timescale/timescaledb`)](https://github.com)**  
-
-  Industry-standard open-source time-series database and visualization suite for real-time continuous emissions monitoring (CEMS), utility metering, and plant safety KPI dashboards.
-
-
-
-- **[OSRM (`Project-OSRM/osrm-backend`) & QGIS (`qgis/QGIS`)](https://github.com)**
+Pricing, company revenue/valuation figures, and GitHub star counts are provided for informational purposes and reflect publicly available data as of December 2026. Always verify current pricing and licensing directly with the vendor.
