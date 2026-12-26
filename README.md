@@ -5,6 +5,7 @@
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Environment-Health-Safety-EHS/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Environment-Health-Safety-EHS?style=flat-square&color=10B981" alt="GitHub Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Environment-Health-Safety-EHS/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🛡️ Awesome Environment, Health & Safety (EHS)
@@ -96,6 +97,14 @@ The global **EHS software market** is estimated at **$2.8 billion to $7.6 billio
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request to add or update EHS SaaS platforms or open-source projects. Keep descriptions factual, include official links, and verify pricing/star counts before submitting.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Environment-Health-Safety-EHS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Environment-Health-Safety-EHS&type=date&legend=top-left)
+
+## ☕ Support
+
+Thank you for exploring **Awesome Environment, Health & Safety (EHS)**! If you find this list helpful, please consider **starring** ⭐, **forking** 🍴, or **sharing** it with your network. You can also support ongoing maintenance and curation by buying a coffee via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
 
 ## ⚖️ Disclaimer
 
